@@ -1,0 +1,89 @@
+Create a modern, professional, trust-focused real estate broker website named 
+"Puffin Housing".
+
+Business Type:
+Real Estate Consulting & Property Brokerage (India)
+
+Purpose:
+To help users find the best property for:
+- Ready to Move Homes
+- Under Construction Projects
+- Investment Properties
+- Self-Use Residential Properties
+
+Core USPs:
+- 24x7 customer support
+- Zero brokerage for buyers
+- Only legally approved and verified projects
+- Personalized property suggestions based on user needs
+- High trust, transparency, and reliability
+
+Target Audience:
+- First-time home buyers
+- Property investors
+- Families looking for self-use homes
+- Working professionals in India
+
+Website Pages:
+1. Home Page
+   - Hero section with tagline: "Your Trusted Property Partner – Zero Brokerage, 100% Legal"
+   - Call-to-action buttons: "Find Property", "Talk to Expert"
+   - Short explanation of services
+
+2. About Us
+   - Who we are
+   - Mission & vision
+   - Why Puffin Housing is different
+   - Focus on trust, legal projects, and customer-first approach
+
+3. Services
+   - Ready to Move Properties
+   - Under Construction Projects
+   - Investment Advisory
+   - Self-Use Property Consultation
+   - Legal Verified Projects
+   - Zero Brokerage Service
+
+4. Property Categories Page
+   - Filters: Budget, Location, Property Type, Purpose (Investment / Self-use)
+   - Clean property cards with price, location, status
+
+5. Why Choose Us
+   - Zero Brokerage
+   - 100% Legal Projects
+   - Personalized Property Matching
+   - 24x7 Support
+   - End-to-End Assistance
+
+6. Contact Us
+   - Contact form
+   - WhatsApp button
+   - Phone & Email placeholders
+
+Design Requirements:
+- Clean, modern, professional UI
+- Trust-building colors (blue, white, subtle green)
+- Mobile responsive
+- Fast loading
+- Simple navigation
+- Real estate images and icons
+
+Tech Requirements:
+- SEO friendly structure
+- Proper headings (H1, H2)
+- Clean HTML, CSS, JavaScript
+- Ready for future backend integration
+- Easy to edit content
+
+Extra:
+- Add testimonials section
+- Add FAQ section
+- Add call-to-action sections throughout the website
+
+Tone:
+Professional, friendly, trustworthy, customer-focused
+
+Generate complete working website code with:
+- HTML
+- CSS
+- JavaScript
