@@ -3,6 +3,8 @@ import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+import logoImg from "@/assets/logo.jpg";
+
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -29,12 +31,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           <Link href="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white font-display font-bold text-xl shadow-lg shadow-primary/30 group-hover:scale-105 transition-transform">
-              P
-            </div>
-            <span className={`font-display font-bold text-2xl tracking-tight ${scrolled ? "text-foreground" : "text-foreground"}`}>
-              Puffin<span className="text-primary">Housing</span>
-            </span>
+            <img src={logoImg} alt="Puffin Realtor" className="h-12 w-auto group-hover:scale-105 transition-transform" />
           </Link>
 
           {/* Desktop Menu */}

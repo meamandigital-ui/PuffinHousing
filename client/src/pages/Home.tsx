@@ -32,8 +32,8 @@ export default function Home() {
                 <ShieldCheck className="w-4 h-4" /> 100% Legal & Verified Properties
               </div>
               <h1 className="text-5xl lg:text-7xl font-display font-bold text-foreground leading-[1.1] mb-6">
-                Your Trusted <br />
-                <span className="text-gradient">Property Partner</span>
+                Puffin <br />
+                <span className="text-gradient">Realtor</span>
               </h1>
               <p className="text-xl text-muted-foreground mb-8 max-w-lg leading-relaxed">
                 Experience zero brokerage and complete peace of mind. We help you find your dream home with 100% transparency.

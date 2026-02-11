@@ -1,6 +1,8 @@
 import { Link } from "wouter";
 import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from "lucide-react";
 
+import logoImg from "@/assets/logo.jpg";
+
 export function Footer() {
   return (
     <footer className="bg-slate-900 text-white pt-16 pb-8">
@@ -10,12 +12,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white font-display font-bold text-xl">
-                P
-              </div>
-              <span className="font-display font-bold text-2xl tracking-tight text-white">
-                Puffin<span className="text-primary">Housing</span>
-              </span>
+              <img src={logoImg} alt="Puffin Realtor" className="h-14 w-auto brightness-0 invert" />
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed">
               Your trusted partner in finding the perfect home. We prioritize transparency, legality, and your satisfaction above all else.
@@ -73,7 +70,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-slate-800 mt-12 pt-8 text-center text-slate-500 text-sm">
-          <p>© {new Date().getFullYear()} Puffin Housing. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Puffin Realtor. All rights reserved.</p>
         </div>
       </div>
     </footer>
